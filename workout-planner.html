@@ -22,7 +22,7 @@
 }
 * { margin:0; padding:0; box-sizing:border-box; }
 body { background: var(--bg); color: var(--text); font-family: 'Noto Sans TC', sans-serif; min-height: 100vh; }
-
+ 
 nav {
   background: var(--surface); border-bottom: 1px solid var(--border);
   padding: 0 24px; display: flex; align-items: center;
@@ -31,14 +31,14 @@ nav {
 }
 .nav-brand { font-family: 'DM Mono', monospace; font-weight: 500; font-size: 14px; color: var(--accent); letter-spacing: 0.05em; }
 .nav-tag { font-size: 11px; background: var(--tag-bg); color: var(--tag-text); border-radius: 3px; padding: 2px 8px; font-family: 'DM Mono', monospace; }
-
+ 
 .page { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
-
+ 
 .hero { text-align: center; margin-bottom: 48px; }
 .hero h1 { font-size: clamp(26px,5vw,42px); font-weight: 900; letter-spacing: -0.02em; line-height: 1.2; margin-bottom: 10px; }
 .hero h1 span { color: var(--accent); }
 .hero p { color: var(--text-muted); font-size: 14px; line-height: 1.7; }
-
+ 
 /* ── PROXY SETUP BANNER ── */
 .setup-banner {
   background: #fff8f0;
@@ -69,7 +69,7 @@ nav {
 .proxy-status { margin-top: 8px; font-size: 12px; }
 .proxy-status.ok { color: #2d5a27; }
 .proxy-status.err { color: #c0392b; }
-
+ 
 .form-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 32px; margin-bottom: 24px; }
 .form-section-title { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
@@ -84,7 +84,7 @@ input[type=text], input[type=number], select, textarea {
 }
 input:focus, select:focus, textarea:focus { outline: none; border-color: var(--accent); }
 textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
-
+ 
 .check-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 4px; }
 .check-item {
   display: flex; align-items: center; gap: 6px;
@@ -95,7 +95,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
 .check-item input { display: none; }
 .check-item:has(input:checked) { background: var(--tag-bg); border-color: var(--accent); color: var(--accent); font-weight: 700; }
 .check-item .icon { font-size: 15px; }
-
+ 
 .btn-generate {
   width: 100%; padding: 16px; background: var(--accent); color: white; border: none;
   border-radius: var(--radius); font-family: 'Noto Sans TC', sans-serif;
@@ -108,25 +108,25 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
 .btn-generate.loading .spinner { display: block; }
 .btn-generate.loading .btn-text { opacity: 0.7; }
 @keyframes spin { to { transform: rotate(360deg); } }
-
+ 
 .error-box { background: #fff3f0; border: 1px solid #fca99a; border-radius: 8px; padding: 14px 16px; font-size: 13px; color: #c0392b; margin-top: 12px; display: none; }
-
+ 
 #result-area { display: none; margin-top: 40px; animation: fadeUp 0.4s ease; }
 @keyframes fadeUp { from { opacity:0; transform: translateY(12px); } to { opacity:1; transform:none; } }
-
+ 
 .result-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 12px; }
 .result-title { font-size: 20px; font-weight: 900; letter-spacing: -0.01em; }
 .result-actions { display: flex; gap: 8px; }
 .btn-sm { padding: 7px 14px; border-radius: 6px; font-size: 12px; font-weight: 700; cursor: pointer; border: 1.5px solid var(--border); background: var(--surface); color: var(--text); font-family: 'Noto Sans TC', sans-serif; transition: all 0.15s; }
 .btn-sm:hover { border-color: var(--accent); color: var(--accent); }
-
+ 
 .view-tabs { display: flex; gap: 4px; background: var(--surface2); border-radius: 8px; padding: 4px; margin-bottom: 20px; width: fit-content; }
 .view-tab { padding: 7px 18px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; border: none; background: transparent; color: var(--text-muted); font-family: 'Noto Sans TC', sans-serif; transition: all 0.15s; }
 .view-tab.active { background: var(--surface); color: var(--accent); box-shadow: 0 1px 4px rgba(0,0,0,0.1); }
-
+ 
 #view-interactive { display: block; }
 #view-text { display: none; }
-
+ 
 .day-nav { display: flex; gap: 8px; margin-bottom: 20px; flex-wrap: wrap; }
 .day-btn { flex: 1; min-width: 120px; padding: 12px 10px; border-radius: 8px; border: 1.5px solid var(--border); background: var(--surface); cursor: pointer; text-align: center; font-family: 'Noto Sans TC', sans-serif; transition: all 0.15s; }
 .day-btn.active { border-color: var(--accent); background: var(--tag-bg); }
@@ -135,12 +135,12 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
 .day-btn.active .d-title { color: var(--accent); }
 .day-content { display: none; }
 .day-content.active { display: block; animation: fadeUp 0.25s ease; }
-
+ 
 .sec-header { display: flex; align-items: center; gap: 10px; margin: 24px 0 12px; }
 .sec-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
 .sec-header h3 { font-family: 'DM Mono', monospace; font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-muted); }
 .sec-header .mins { margin-left: auto; font-family: 'DM Mono', monospace; font-size: 11px; border: 1px solid var(--border); border-radius: 3px; padding: 2px 8px; color: var(--text-muted); }
-
+ 
 .ex-cards { display: flex; flex-direction: column; gap: 10px; }
 .ex-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 52px 1fr; gap: 14px; align-items: start; }
 .ex-icon-box { width: 52px; height: 52px; background: var(--surface2); border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 26px; flex-shrink: 0; }
@@ -151,7 +151,7 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
 .ex-tag.warn { color: var(--accent2); border-color: var(--accent2); background: rgba(232,82,26,0.06); }
 .ex-tag.qty { color: var(--accent3); border-color: var(--accent3); background: rgba(26,107,138,0.06); }
 .ex-tag.equip { color: var(--accent); border-color: var(--accent); background: var(--tag-bg); }
-
+ 
 .hiit-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
 .hiit-table { width: 100%; border-collapse: collapse; font-size: 13px; }
 .hiit-table thead { background: var(--surface2); }
@@ -163,28 +163,28 @@ textarea { resize: vertical; min-height: 80px; line-height: 1.6; }
 .phase-dot { width: 7px; height: 7px; border-radius: 50%; }
 .phase-dot.hi { background: var(--accent2); }
 .phase-dot.lo { background: var(--accent3); }
-
+ 
 #view-text .text-output { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 24px; font-size: 13.5px; line-height: 1.9; white-space: pre-wrap; font-family: 'Noto Sans TC', sans-serif; color: var(--text); }
 .copy-btn { margin-top: 10px; width: 100%; padding: 10px; border: 1.5px solid var(--border); background: var(--surface); border-radius: 8px; cursor: pointer; font-size: 13px; font-family: 'Noto Sans TC', sans-serif; font-weight: 700; color: var(--text-muted); transition: all 0.15s; }
 .copy-btn:hover { border-color: var(--accent); color: var(--accent); }
-
+ 
 footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: 'DM Mono', monospace; color: var(--text-muted); border-top: 1px solid var(--border); margin-top: 60px; letter-spacing: 0.05em; }
 </style>
 </head>
 <body>
-
+ 
 <nav>
   <span class="nav-brand">💪 FitPlanner</span>
   <span class="nav-tag">AI 個人化排課</span>
 </nav>
-
+ 
 <div class="page">
-
+ 
   <div class="hero">
     <h1>輸入你的狀況<br><span>AI 幫你排課表</span></h1>
     <p>填入身體條件、可用器材與時間，即時生成個人化健身課表<br>由 Claude AI 擔任你的私人教練</p>
   </div>
-
+ 
   <!-- ── PROXY SETUP ── -->
   <div class="setup-banner">
     <div class="setup-title">⚙ 第一次使用設定 — 填入你的 Cloudflare Worker 網址</div>
@@ -195,7 +195,7 @@ footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: '
     </div>
     <div class="proxy-status" id="proxy-status"></div>
   </div>
-
+ 
   <!-- ── FORM ── -->
   <div class="form-card">
     <div class="form-section-title">👤 訓練者資訊</div>
@@ -246,7 +246,7 @@ footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: '
       </div>
     </div>
   </div>
-
+ 
   <div class="form-card">
     <div class="form-section-title">🏋 現有器材（可複選）</div>
     <div class="check-grid" id="equipment-grid">
@@ -271,7 +271,7 @@ footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: '
       <input type="text" id="extra-equip" placeholder="例如：有健身房機械、游泳池...">
     </div>
   </div>
-
+ 
   <div class="form-card">
     <div class="form-section-title">⚙️ 訓練偏好</div>
     <div class="form-grid">
@@ -299,13 +299,13 @@ footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: '
       </div>
     </div>
   </div>
-
+ 
   <button class="btn-generate" id="gen-btn" onclick="generate()">
     <div class="spinner"></div>
     <span class="btn-text">✨ 生成我的專屬課表</span>
   </button>
   <div class="error-box" id="error-box"></div>
-
+ 
   <!-- ── RESULT ── -->
   <div id="result-area">
     <div class="result-header">
@@ -328,17 +328,17 @@ footer { text-align: center; padding: 32px 20px; font-size: 11px; font-family: '
       <button class="copy-btn" onclick="copyText()">📋 複製全部文字</button>
     </div>
   </div>
-
+ 
 </div>
-
+ 
 <footer>
   FitPlanner · Powered by Claude AI · 課表僅供參考，請依個人身體狀況調整
 </footer>
-
+ 
 <script>
 // ── PROXY 設定（存 localStorage）──
 const PROXY_KEY = 'fitplanner_proxy_url';
-
+ 
 window.addEventListener('DOMContentLoaded', () => {
   const saved = localStorage.getItem(PROXY_KEY);
   if (saved) {
@@ -351,7 +351,7 @@ window.addEventListener('DOMContentLoaded', () => {
       (this.value === 'couple' || this.value === 'group') ? 'flex' : 'none';
   });
 });
-
+ 
 function saveProxy() {
   const url = document.getElementById('proxy-url').value.trim();
   if (!url.startsWith('https://')) {
@@ -363,27 +363,27 @@ function saveProxy() {
   document.getElementById('proxy-status').textContent = '✅ 已儲存！下次開啟此頁面不需要重新填寫。';
   document.getElementById('proxy-status').className = 'proxy-status ok';
 }
-
+ 
 function getProxy() {
   return localStorage.getItem(PROXY_KEY) || document.getElementById('proxy-url').value.trim();
 }
-
+ 
 // ── GENERATE ──
 function getChecked(id) {
   return [...document.querySelectorAll(`#${id} input:checked`)].map(i => i.value);
 }
-
+ 
 async function generate() {
   const proxyUrl = getProxy();
   if (!proxyUrl) {
     showError('❌ 請先填入 Cloudflare Worker 網址並儲存');
     return;
   }
-
+ 
   const equipment = getChecked('equipment-grid');
   const extra = document.getElementById('extra-equip').value.trim();
   const allEquip = extra ? [...equipment, extra] : equipment;
-
+ 
   const prompt = buildPrompt({
     mode: document.getElementById('mode').value,
     daysPerWeek: document.getElementById('days-per-week').value,
@@ -396,10 +396,10 @@ async function generate() {
     level: document.getElementById('level').value,
     notes: document.getElementById('notes').value,
   });
-
+ 
   setLoading(true);
   clearError();
-
+ 
   try {
     const response = await fetch(proxyUrl, {
       method: 'POST',
@@ -410,12 +410,12 @@ async function generate() {
         messages: [{ role: 'user', content: prompt }]
       })
     });
-
+ 
     if (!response.ok) {
       const err = await response.json().catch(() => ({}));
       throw new Error(err.error?.message || `Proxy 回應錯誤 ${response.status}，請確認 Worker 網址是否正確`);
     }
-
+ 
     const data = await response.json();
     const text = data.content?.map(b => b.text || '').join('') || '';
     let parsed;
@@ -425,7 +425,7 @@ async function generate() {
     } catch(e) {
       throw new Error('AI 回應格式有誤，請重試一次');
     }
-
+ 
     renderResult(parsed);
   } catch(e) {
     showError('❌ ' + e.message);
@@ -433,11 +433,11 @@ async function generate() {
     setLoading(false);
   }
 }
-
+ 
 // ── PROMPT ──
 function buildPrompt(p) {
   return `你是一位擁有 NASM-CPT 認證的專業健身教練。請根據以下條件生成一份完整的健身課表，並以 JSON 格式回傳（不要加任何說明文字，只回傳 JSON）。
-
+ 
 【訓練條件】
 - 訓練模式：${p.mode}
 - 每週訓練天數：${p.daysPerWeek} 天
@@ -449,10 +449,10 @@ function buildPrompt(p) {
 - 訓練者B：${p.personB || '無'}
 - 可用器材：${p.equipment.join('、')}
 - 特別備註：${p.notes || '無'}
-
+ 
 【JSON 格式要求】
 請回傳以下格式（days 陣列長度 = 訓練天數）：
-
+ 
 {
   "planTitle": "課表名稱（中文，有創意）",
   "planSummary": "一句話說明課表設計邏輯",
@@ -470,41 +470,41 @@ function buildPrompt(p) {
   ],
   "textVersion": "純文字完整課表，繁體中文，格式清楚，可直接複製傳給別人"
 }
-
+ 
 重要：所有說明用繁體中文白話文，warning 要針對訓練者身體狀況給具體安全提醒，若無跑步機則 hiit 改為其他有氧方式。`;
 }
-
+ 
 // ── RENDER ──
 function renderResult(data) {
   document.getElementById('text-output').textContent = data.textVersion || '';
   document.getElementById('plan-title').textContent = '📋 ' + (data.planTitle || '你的專屬課表');
-
+ 
   const dayNav = document.getElementById('day-nav');
   const dayContents = document.getElementById('day-contents');
   dayNav.innerHTML = '';
   dayContents.innerHTML = '';
-
+ 
   (data.days || []).forEach((day, i) => {
     const btn = document.createElement('div');
     btn.className = 'day-btn' + (i === 0 ? ' active' : '');
     btn.innerHTML = `<div class="d-label">${day.dayLabel} · ${day.weekday}</div><div class="d-title">${day.focus}</div>`;
     btn.onclick = () => switchDay(i);
     dayNav.appendChild(btn);
-
+ 
     const content = document.createElement('div');
     content.className = 'day-content' + (i === 0 ? ' active' : '');
     content.id = 'dc-' + i;
     content.innerHTML = buildDayHTML(day, data.timeBreakdown || {});
     dayContents.appendChild(content);
   });
-
+ 
   document.getElementById('result-area').style.display = 'block';
   setTimeout(() => document.getElementById('result-area').scrollIntoView({ behavior: 'smooth' }), 100);
 }
-
+ 
 function buildDayHTML(day, tb) {
   let h = '';
-
+ 
   // 暖身
   h += sectionHeader('#2d5a27', '動態暖身', tb.warmup);
   h += '<div class="ex-cards">';
@@ -515,7 +515,7 @@ function buildDayHTML(day, tb) {
     ]);
   });
   h += '</div>';
-
+ 
   // 主訓練
   h += sectionHeader('#e8521a', '主要肌力訓練', tb.main);
   h += '<div class="ex-cards">';
@@ -529,7 +529,7 @@ function buildDayHTML(day, tb) {
     ]);
   });
   h += '</div>';
-
+ 
   // HIIT
   if (day.hiit && day.hiit.length) {
     h += sectionHeader('#1a6b8a', '有氧燃脂', tb.cardio);
@@ -540,7 +540,7 @@ function buildDayHTML(day, tb) {
     });
     h += '</tbody></table></div>';
   }
-
+ 
   // 伸展
   h += sectionHeader('#8b5cf6', '靜態伸展', tb.stretch);
   h += '<div class="ex-cards">';
@@ -548,14 +548,14 @@ function buildDayHTML(day, tb) {
     h += exCard(ex.icon||'🧘', '#f5f0ff', ex.name, ex.tip, [{cls:'qty', text: ex.duration}]);
   });
   h += '</div>';
-
+ 
   return h;
 }
-
+ 
 function sectionHeader(color, title, mins) {
   return `<div class="sec-header"><div class="sec-dot" style="background:${color}"></div><h3>${title}</h3><span class="mins">${mins||'?'} min</span></div>`;
 }
-
+ 
 function exCard(icon, bg, name, desc, tags) {
   const tagHTML = (tags||[]).filter(Boolean).map(t =>
     `<span class="ex-tag ${t.cls||''}" ${t.style?`style="${t.style}"`:''}>${t.text}</span>`
@@ -569,20 +569,20 @@ function exCard(icon, bg, name, desc, tags) {
     </div>
   </div>`;
 }
-
+ 
 // ── UI HELPERS ──
 function switchDay(idx) {
   document.querySelectorAll('.day-btn').forEach((b,i) => b.classList.toggle('active', i===idx));
   document.querySelectorAll('.day-content').forEach((c,i) => c.classList.toggle('active', i===idx));
 }
-
+ 
 function switchView(v, btn) {
   document.querySelectorAll('.view-tab').forEach(t => t.classList.remove('active'));
   btn.classList.add('active');
   document.getElementById('view-interactive').style.display = v==='interactive' ? 'block' : 'none';
   document.getElementById('view-text').style.display = v==='text' ? 'block' : 'none';
 }
-
+ 
 function copyText() {
   const text = document.getElementById('text-output').textContent;
   navigator.clipboard.writeText(text).then(() => {
@@ -591,20 +591,20 @@ function copyText() {
     setTimeout(() => btn.textContent = '📋 複製全部文字', 2000);
   });
 }
-
+ 
 function setLoading(on) {
   const btn = document.getElementById('gen-btn');
   btn.disabled = on;
   btn.classList.toggle('loading', on);
   btn.querySelector('.btn-text').textContent = on ? 'AI 正在設計課表中...' : '✨ 生成我的專屬課表';
 }
-
+ 
 function showError(msg) {
   const box = document.getElementById('error-box');
   box.textContent = msg;
   box.style.display = 'block';
 }
-
+ 
 function clearError() {
   document.getElementById('error-box').style.display = 'none';
 }
